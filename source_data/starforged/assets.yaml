@@ -219,3 +219,44 @@ assets:
                     - text: After resisting or betraying the entity
                       roll_options: null
                       method: null
+      wildcard:
+        name: Wildcard
+        <<: *PathAsset
+        _source:
+          <<: *Source
+          authors:
+            - name: Shawn Tomkin
+            - name: bandti
+          date: 2026-07-30
+        abilities:
+          - text: &TakeWildcardAssetMove |-
+              You are gifted with adaptability, and have one wildcard path asset. When you choose or swap the wildcard, set your momentum to its reset (if higher than that value). Then, roll +wits. On a strong hit, gain the asset with all abilities marked. On a weak hit, the asset has two marked abilities and cannot be upgraded. On a miss, as with a weak hit, but you must spend 2 experience when you next swap the wildcard; until you do, the wildcard counts as an impact.
+            enabled: true
+            moves:
+              take_wildcard_asset:
+                name: Take Wildcard Asset
+                type: move
+                roll_type: action_roll
+                trigger:
+                  text: When you choose or swap the wildcard...
+                  conditions:
+                    - method: player_choice
+                      roll_options:
+                        - using: stat
+                          stat: wits
+                text: *TakeWildcardAssetMove
+                outcomes:
+                  strong_hit:
+                    text: On a __strong hit__, gain the asset with all abilities marked.
+                  weak_hit:
+                    text: On a __weak hit__, the asset has two marked abilities and cannot be upgraded.
+                  miss:
+                    text: On a __miss__, the asset has two marked abilities and cannot be upgraded. You must spend 2 experience when you next swap the wildcard; until you do, the wildcard counts as an impact.
+          - text: |-
+              As above, and you may let fate guide your path by forming a deck of 6 path assets and drawing one randomly as the wildcard. If you do, reroll any dice. On a match, draw again, choose either asset as the wildcard, and mark 1 tick on your quests legacy track.
+            enhance_moves:
+              - enhances:
+                  - asset.ability.move:giveaways_starforged/giveaways/wildcard.0.take_wildcard_asset
+                roll_type: action_roll
+          - text: |-
+              When you swap the wildcard, spend 3 experience to make the former wildcard a standard asset, keeping its marked abilities.

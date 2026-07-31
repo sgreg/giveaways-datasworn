@@ -15,6 +15,7 @@ Datasworn YAML sources and compiled JSON files for the Discord giveaway assets.
 | **Mutated**      | 05/26 | sumnox           |    |       | x  |    |              |
 | **Pactbound**    | 03/26 | WolfJuggler      |    |       | x  | x  | Supernatural |
 | **Stone Lizard** | 04/26 | Korokage         |    |   x   |    |    |              |
+| **Wildcard**     | 07/26 | bandti           |    |       | x  | x  |              |
 
 
 - Assets compatible with Ironsworn and Delve are defined in [`source_data/classic/assets.yml`](source_data/classic/assets.yaml) and available in the `giveaways_classic-datasworn.xx.xx.x.json` file in the release.
