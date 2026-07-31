@@ -8,9 +8,6 @@ OUTFILE_SF = $(OUTDIR)/$(DATASWORN_ID_SF)-datasworn.$(VERSION).json
 
 all: get
 
-foo:
-	@echo $(OUTFILE_IS) $(OUTFILE_SF)
-
 sanity:
 	@if [[ ${PWD}/ == */.dsbuild/ || ! -d .dsbuild ]] ; then\
 		echo "Must be run from source repository root directory";\
