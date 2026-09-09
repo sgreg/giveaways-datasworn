@@ -12,11 +12,11 @@ Datasworn YAML sources and compiled JSON files for the Discord giveaway assets.
 | **Anomalist**    | 06/26 | Zachary Matheson |    |       | x  |    |              |
 | **Bearer**       | 02/26 | DiceGoblin       | x  |   x   | x  | x  | Supernatural |
 | **Forger**       | 01/26 | everhaunted      |    |       | x  | x  |              |
+| **Moonbound**    | 08/26 | Colin            |    |       |    | x  |              |
 | **Mutated**      | 05/26 | sumnox           |    |       | x  |    |              |
 | **Pactbound**    | 03/26 | WolfJuggler      |    |       | x  | x  | Supernatural |
 | **Stone Lizard** | 04/26 | Korokage         |    |   x   |    |    |              |
 | **Wildcard**     | 07/26 | bandti           |    |       | x  | x  |              |
-
 
 - Assets compatible with Ironsworn and Delve are defined in [`source_data/classic/assets.yml`](source_data/classic/assets.yaml) and available in the `giveaways_classic-datasworn.xx.xx.x.json` file in the release.
 - Assets compatible with Starforged and Sundered Isles are defined in [`source_data/starforged/assets.yml`](source_data/starforged/assets.yaml) and availble in the `giveaways_starforged-datasworn.xx.xx.x.json` file in the release.

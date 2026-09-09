@@ -140,6 +140,29 @@ assets:
                       method: null
           - text: |-
               When you prepare forged identification, you or an ally take +2 momentum when first adopting the persona. In addition, for as long as the ruse remains undetected and relevant to the situation, increase the imposter’s momentum reset by 1.
+      moonbound:
+        name: Moonbound
+        <<: *PathAsset
+        _source:
+          <<: *Source
+          authors:
+            - name: Shawn Tomkin
+            - name: Colin
+          date: 2026-09-09
+        tags:
+          starforged:
+            recommended: false
+          sundered_isles:
+            recommended: true
+            starforged_friendly: false
+        abilities:
+          - text: |-
+              The Twin Fates guide your destiny. Every few days, check the Fates: set your stats to their normal values, then roll the challenge dice as Cinder and Wraith. If Cinder is higher, raise iron or heart by 1 and lower edge or shadow by 1. If Wraith is higher, reverse this. On a match, choose which holds sway. Mark the adjusted stats as fated. When you make a move with a fated stat, take +1 momentum on a match.
+            enabled: true
+          - text: |-
+              Choose Cinder or Wraith as your favored Fate. While that moon holds sway, increase your momentum reset by 1.
+          - text: |-
+              While Cinder holds sway, you may envision a prophetic glimpse of a fierce foe or ardent lover. While Wraith holds sway, it reveals a secret rival or mysterious benefactor. [Ask the Oracle](datasworn:move.oracle_rollable:starforged/fate/ask_the_oracle.fifty_fifty) for three details about that fated individual. Once per detail, when you make a move acting on the foresight, reroll any dice.
       mutated:
         name: Mutated
         <<: *PathAsset
