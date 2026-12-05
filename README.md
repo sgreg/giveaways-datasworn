@@ -1,3 +1,8 @@
+> [!NOTE]
+> The giveaway assets are now part of the [Datasworn Official Content repository](https://github.com/datasworn-community/official-content) and this repository is no longer active.
+
+---
+
 # giveaways-datasworn
 
 Datasworn YAML sources and compiled JSON files for the Discord giveaway assets.
